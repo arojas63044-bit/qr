@@ -1,0 +1,2 @@
+# qr
+practica 1
